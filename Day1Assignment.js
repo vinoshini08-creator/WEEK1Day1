@@ -1,0 +1,15 @@
+var firstName = "Peter";
+console.log(firstName);
+console.log(typeof firstName);
+var companyName = "ABC Technologies";
+console.log(companyName);
+console.log(typeof companyName);
+var mobileNumber = 9952069193;
+console.log(mobileNumber);
+console.log(typeof mobileNumber);
+var isAutomation = true;
+console.log(typeof isAutomation);
+console.log(isAutomation);
+var hasPlaywright;
+console.log(hasPlaywright);
+console.log(typeof hasPlaywright);
